@@ -9,9 +9,9 @@ Proyek ini memprediksi risiko `Fail` atau `Withdrawn` untuk setiap pendaftaran m
 | Berkas | Isi |
 | --- | --- |
 | [Notebook revisi](OULAD_HGNN_Revisi.ipynb) | Notebook utama dengan pra-pemrosesan data, konstruksi graf, perbandingan HGNN dengan MLP, evaluasi, dan skor risiko. |
-| [Notebook tahap proposal](OULAD_HGNN_Proposal_%282%29.ipynb) | Implementasi awal, eksperimen, dan visualisasi pada tahap proposal. |
 
-Visualisasi dan tabel hasil pengerjaan tersimpan di output kedua notebook. Notebook revisi memuat eksplorasi data, kurva pelatihan, grafik evaluasi, dan analisis struktur graf di bagian lampiran.
+
+Visualisasi dan tabel hasil pengerjaan tersimpan di output notebook. Notebook revisi memuat eksplorasi data, kurva pelatihan, grafik evaluasi, dan analisis struktur graf di bagian lampiran.
 
 ## Dataset dan pembagian periode
 
